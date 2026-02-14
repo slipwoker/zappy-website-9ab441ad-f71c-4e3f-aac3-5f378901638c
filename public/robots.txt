@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://govtalent-9ab441ad.zappy5.app/sitemap.xml

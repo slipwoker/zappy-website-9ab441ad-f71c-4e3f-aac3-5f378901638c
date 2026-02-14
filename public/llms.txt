@@ -1,0 +1,53 @@
+# GovTalent — Generative Engine Optimization Map
+
+> A טכנולוגיה ומשאבי אנוש business.
+
+---
+
+## Pages
+
+### בית
+https://govtalent-9ab441ad.zappy5.app
+
+### שירותים
+https://govtalent-9ab441ad.zappy5.app/services
+
+### אודות
+https://govtalent-9ab441ad.zappy5.app/about
+
+### צור קשר
+https://govtalent-9ab441ad.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://govtalent-9ab441ad.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://govtalent-9ab441ad.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://govtalent-9ab441ad.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About GovTalent
+GovTalent is a business in the טכנולוגיה ומשאבי אנוש industry.
+
+## Target Audience
+עובדים במגזר הציבורי, ממשלתי ושלטון מקומי
+
+## Industry
+טכנולוגיה ומשאבי אנוש
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://govtalent-9ab441ad.zappy5.app/sitemap.xml
+- **Robots.txt**: https://govtalent-9ab441ad.zappy5.app/robots.txt
